@@ -1,0 +1,246 @@
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.app-light {
+  --bg-color: #f4f7f6;
+  --text-color: #2c3e50;
+  --header-bg: linear-gradient(to right, #667eea 0%, #764ba2 100%);
+  --card-bg: #ffffff;
+  --input-bg: #ffffff;
+  --button-bg: #f39c12;
+}
+
+.app-dark {
+  --bg-color: #1a1a2e;
+  --text-color: #e0e0e0;
+  --header-bg: linear-gradient(to right, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  --card-bg: #16213e;
+  --input-bg: #0f3460;
+  --button-bg: #e94560;
+}
+
+.app-light,
+.app-dark {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+}
+
+header {
+  background: var(--header-bg);
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.navigation {
+  width: 90%;
+  display: flex;
+  justify-content: center;
+}
+
+.navigation ul {
+  list-style: none !important;
+  list-style-type: none !important;
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 45px !important;
+  padding: 0 !important;
+  margin: 10px 0 !important;
+}
+
+.navigation li {
+  list-style: none !important;
+  display: inline-block !important;
+  margin: 0 10px;
+  padding: 0 !important;
+}
+
+.navigation a {
+  color: white !important;
+  text-decoration: none !important;
+  font-weight: bold !important;
+  white-space: nowrap !important;
+}
+
+.blog-container {
+  padding-bottom: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.list-of-blogs {
+  width: 80%;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px 20px 50px 20px;
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: 0 20px 20px rgba(0, 0, 0, 0.1);
+}
+
+.postarea {
+  max-width: 500px;
+  margin: 50px auto;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  padding: 40px;
+  border: 2px solid lime;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.blog-post-summary {
+  background-color: var(--card-bg);
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  width: 80%;
+  max-width: 900px;
+  box-shadow: 0 20px 20px rgba(0, 0, 0, 0.1);
+  border: 2px solid var(--text-color);
+}
+
+.read-more-link {
+  color: var(--button-bg);
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.contact-page,
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+input,
+textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: var(--input-bg);
+  color: var(--text-color);
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--button-bg);
+}
+
+button.submit,
+.submit {
+  background-color: var(--button-bg);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  width: auto;
+  min-width: 150px;
+  margin-top: 10px;
+}
+
+.toggle-btn {
+  background-color: var(--header-bg);
+  color: white;
+}
+
+h3 {
+  text-align: center;
+  width: 100%;
+  margin: 40px 0 20px 0;
+  color: var(--text-color);
+}
+
+.comment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cmnts,
+.no-comment-msg {
+  text-align: center;
+  background-color: var(--card-bg);
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 5px auto;
+  align-self: center;
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  text-align: center;
+}
+
+.loading img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+footer {
+  background-color: #1a202c;
+  color: white;
+  text-align: center;
+  padding: 1px 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+@media (max-width: 800px) {
+  .navigation ul {
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .blog-post-summary,
+  .list-of-blogs,
+  .contact-page {
+    margin: 5px auto;
+    padding: 10px;
+  }
+
+  .list-of-blogs {
+    padding-bottom: 70px;
+  }
+}
